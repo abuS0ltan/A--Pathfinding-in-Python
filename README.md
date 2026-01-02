@@ -35,7 +35,7 @@ Easy to test with custom maps.
 
 Clone the repository:
 
-git clone https://github.com/your-username/SkillStack-AI-Python.git
+git clone https://github.com/abuS0ltan/A-Star-Pathfinding-in-Python.git 
 
 
 Navigate to the folder:
